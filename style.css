@@ -2,3 +2,5 @@
 .primary:hover,.filters button:hover{border-color:#999;filter:brightness(1.15)}
 
 .hero{padding-bottom:46px}.intro{padding-bottom:0}
+
+.stats{grid-template-columns:repeat(5,minmax(0,1fr))}.stats div{padding:20px 18px}.stats strong{font-size:36px}@media(max-width:850px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-bottom:1px solid var(--line)}.stats div:first-child{grid-column:1/-1}.stats div:nth-child(even){border-left:0}.stats div:nth-last-child(-n+2){border-bottom:0}}@media(max-width:550px){.stats strong{font-size:28px}.stats div{padding:14px}}
